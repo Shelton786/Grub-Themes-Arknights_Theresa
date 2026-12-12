@@ -1,0 +1,137 @@
+{
+  "format": "grub-studio-project",
+  "version": 1,
+  "savedAt": "2026-12-12T12:29:16.691Z",
+  "document": {
+    "name": "Untitled_Theme_1080p",
+    "resolution": {
+      "label": "1920x1080 FHD",
+      "width": 1920,
+      "height": 1080,
+      "aspect": "16:9"
+    },
+    "globals": {
+      "titleText": "",
+      "desktopImage": "background.png",
+      "desktopColor": "#0B0E14",
+      "terminalFont": "",
+      "terminalBox": ""
+    },
+    "nodes": [
+      {
+        "id": "main_menu",
+        "type": "boot_menu",
+        "name": "main_menu",
+        "transform": {
+          "x": 53,
+          "y": 220,
+          "width": 447,
+          "height": 620,
+          "anchor": "c",
+          "usePercentage": true,
+          "widthMode": "%",
+          "heightMode": "%",
+          "positionMode": "%"
+        },
+        "editorMeta": {
+          "visible": true,
+          "locked": false
+        },
+        "properties": {
+          "item_font": "Mojangles Regular 16",
+          "selected_item_font": "",
+          "item_color": "#E3E2E6",
+          "selected_item_color": "#FFB9D3",
+          "item_height": 42,
+          "item_padding": 8,
+          "item_spacing": 8,
+          "item_icon_space": 12,
+          "icon_width": 42,
+          "icon_height": 42,
+          "max_items_shown": 0,
+          "menu_pixmap_style": "menu_frame_*.png",
+          "selected_item_pixmap_style": "select_*.png",
+          "item_pixmap_style": "",
+          "icons_dir": "icons/",
+          "scrollbar": false,
+          "scrollbar_frame": "scrollbar_frame_*.png",
+          "scrollbar_thumb": "scrollbar_thumb_*.png",
+          "scrollbar_slice": "east",
+          "scrollbar_width": 16,
+          "scrollbar_thumb_overlay": false,
+          "scrollbar_left_pad": 2,
+          "scrollbar_right_pad": 0,
+          "scrollbar_top_pad": 0,
+          "scrollbar_bottom_pad": 0
+        }
+      },
+      {
+        "id": "__timeout__",
+        "type": "progress_bar",
+        "name": "__timeout__",
+        "transform": {
+          "x": 54,
+          "y": 800,
+          "width": 447,
+          "height": 40,
+          "anchor": "c",
+          "usePercentage": true,
+          "heightMode": "%",
+          "widthMode": "%",
+          "positionMode": "%"
+        },
+        "editorMeta": {
+          "visible": true,
+          "locked": false
+        },
+        "properties": {
+          "text": "当前选中系统将会在 %d 秒后启动",
+          "font": "Mojangles Regular 16",
+          "fg_color": "#CF5689",
+          "bg_color": "#232834",
+          "border_color": "#4B5563",
+          "text_color": "#E3E2E6",
+          "show_text": true,
+          "bar_style": "",
+          "highlight_style": "",
+          "highlight_overlay": false
+        }
+      }
+    ]
+  },
+  "workspace": {
+    "zoom": 0.65,
+    "panOffset": {
+      "x": 0,
+      "y": 0
+    },
+    "isLayersPanelOpen": false,
+    "grid": {
+      "showGrid": true,
+      "style": "lines",
+      "size": 20,
+      "majorDivision": 5,
+      "contrast": "subtle"
+    },
+    "snap": {
+      "enabled": true,
+      "snapToGrid": true,
+      "snapToObjects": true,
+      "snapToCanvas": true,
+      "threshold": 6
+    }
+  },
+  "assetsManifest": {
+    "styledBoxPatterns": [
+      {
+        "pattern": "select_*.png",
+        "prefix": "select",
+        "ext": ".png"
+      }
+    ],
+    "referencedFiles": [
+      "background.png",
+      "Mojangles Regular 16"
+    ]
+  }
+}
